@@ -20,3 +20,7 @@ npm test     # live testnet: message format, sign-in via the device protocol, re
 npm run check
 npm run live     # real board: sign in to T3N through tcp://127.0.0.1:4820 (approve with PIN + USER)
 ```
+
+## License
+
+Original EgeKey code in this repository is licensed under MIT; see [LICENSE](LICENSE). Third-party components retain their own licenses and notices. This license does not extend to separate EgeKey hardware, firmware or other repositories.
