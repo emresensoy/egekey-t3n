@@ -18,7 +18,13 @@ const t3n = new T3nClient({
   wasmComponent: await loadWasmComponent(),
   handlers: { EthSign: egekeyEthSign(device, info.address, { onPending: () => console.log("board: waiting for approval (PIN, then USER) ...") }) },
 });
-await t3n.handshake();
-const did = await t3n.authenticate(createEthAuthInput(info.address));
-console.log("Connected as:", did.value);
-device.close();
+try {
+  await t3n.handshake();
+  const did = await t3n.authenticate(createEthAuthInput(info.address));
+  console.log("Connected as:", did.value);
+} catch (e) {
+  console.log("Not signed in:", e instanceof Error ? e.message : String(e));
+  process.exitCode = 1;
+} finally {
+  device.close();
+}
