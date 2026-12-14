@@ -1,5 +1,7 @@
 # egekey-t3n
 
+[![CI](https://github.com/emresensoy/egekey-t3n/actions/workflows/ci.yml/badge.svg)](https://github.com/emresensoy/egekey-t3n/actions/workflows/ci.yml)
+
 T3N sign-in with the EgeKey board: an `EthSign` handler for `@terminal3/t3n-sdk` that has the
 board's SE050 sign instead of a private key on the host.
 
