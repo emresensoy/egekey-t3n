@@ -1,0 +1,27 @@
+{
+  "name": "egekey-t3n",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "tsx test/e2e.ts",
+    "check": "tsc -p .",
+    "live": "tsx test/live-board.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@terminal3/t3n-sdk": "^5.47.1",
+    "ethers": "^6.17.0",
+    "tsx": "^4.23.16"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
